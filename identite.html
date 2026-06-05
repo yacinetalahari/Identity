@@ -1,80 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="identite.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <title>Identité</title>
-</head>
-
-<body>
-  <div class="profile">
-    <header class="profile__header">
-      <div class="stats-container">
-        <div class="stat">
-          <span class="stat-value">Student</span>
-          <p>3rd year</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="identite.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <title>Talahari Yassine</title>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-top">
+        <div class="badge-row">
+          <span class="badge badge-accent">Master 1 — AI</span>
+          <span class="badge badge-ghost">UMBB · Boumerdes</span>
         </div>
-        <div class="stat">
-          <span class="stat-value">Major</span>
-          <p>Computer Science</p>
+        <div class="avatar-row">
+          <div class="avatar">TY</div>
+          <div class="name-block">
+            <h1>Talahari Yassine</h1>
+            <span>AI Student · Developer · Instructor</span>
+          </div>
         </div>
-        <div class="stat">
-          <span class="stat-value">Speciality</span>
-          <p>ISIL</p>
+      </div>
+
+      <div class="card-body">
+        <div class="socials">
+          <a
+            href="https://www.linkedin.com/in/yassine-talahari/"
+            target="_blank"
+            title="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a
+            href="https://github.com/yacinetalahari"
+            target="_blank"
+            title="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://x.com/talahriyacine"
+            target="_blank"
+            title="Twitter / X"
+            ><i class="fab fa-x-twitter"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/yacine__.ta"
+            target="_blank"
+            title="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://www.facebook.com/share/19ymP14dcr/"
+            target="_blank"
+            title="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="mailto:yassinetalahari01@gmail.com" title="Email"
+            ><i class="fas fa-envelope"></i
+          ></a>
         </div>
 
+        <div class="tab-nav">
+          <button class="tab-btn active" data-tab="about">About</button>
+          <button class="tab-btn" data-tab="skills">Skills</button>
+          <button class="tab-btn" data-tab="projects">Projects</button>
+        </div>
+
+        <div id="about" class="tab-panel active">
+          <p class="about-text">
+            AI student at <strong>UMBB</strong>, passionate about machine
+            learning, deep learning, and computer vision. I build real things —
+            from <strong>medical AI platforms</strong> to web apps and games.<br /><br />
+            Currently finishing my Master 1 in Artificial Intelligence,
+            graduating in 2026. Also a <strong>mathematics tutor</strong> and
+            <strong>game development instructor</strong> (Godot & Pygame).
+          </p>
+        </div>
+
+        <div id="skills" class="tab-panel">
+          <div class="skills-grid">
+            <div class="skill-group">
+              <div class="skill-label">AI / ML</div>
+              <div class="tags">
+                <span class="tag tag-accent">PyTorch</span>
+                <span class="tag tag-accent">TensorFlow</span>
+                <span class="tag tag-accent">Scikit-learn</span>
+                <span class="tag tag-accent">Computer Vision</span>
+                <span class="tag tag-accent">Transfer Learning</span>
+                <span class="tag tag-accent">CNN</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-label">Web</div>
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Django REST</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">PHP</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-label">Languages</div>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">C</span>
+                <span class="tag">Java</span>
+                <span class="tag">GDScript</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-label">Tools & Game Dev</div>
+              <div class="tags">
+                <span class="tag">Git</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Godot Engine</span>
+                <span class="tag">Pygame</span>
+                <span class="tag">OpenMP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="projects" class="tab-panel">
+          <div class="projects-list">
+            <a
+              class="project-item"
+              href="https://github.com/yacinetalahari"
+              target="_blank"
+            >
+              <div class="project-top">
+                <span class="project-name"
+                  >MediSync — Brain Tumor AI Platform</span
+                >
+                <span class="project-year">2026</span>
+              </div>
+              <div class="project-desc">
+                Classification F1: 0.991 · Segmentation Dice: 0.8696 ·
+                Microservices (Django, FastAPI, Next.js)
+              </div>
+            </a>
+            <a
+              class="project-item"
+              href="https://github.com/yacinetalahari"
+              target="_blank"
+            >
+              <div class="project-top">
+                <span class="project-name">EAMS — Exam Absences System</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-desc">
+                Next.js · Multi-role platform · AI-powered absence validation
+              </div>
+            </a>
+            <a
+              class="project-item"
+              href="https://github.com/yacinetalahari"
+              target="_blank"
+            >
+              <div class="project-top">
+                <span class="project-name">IMDb Sentiment Analysis</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-desc">
+                50K reviews · Naive Bayes, SVM, KNN, ANN · TF-IDF
+              </div>
+            </a>
+            <a
+              class="project-item"
+              href="https://github.com/yacinetalahari"
+              target="_blank"
+            >
+              <div class="project-top">
+                <span class="project-name">Valorant Real-Time Pipeline</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-desc">
+                Streaming data ingestion · Live player stats processing
+              </div>
+            </a>
+            <a
+              class="project-item"
+              href="https://github.com/yacinetalahari/titanic_data_preprocessing_and_modeling_pipeline"
+              target="_blank"
+            >
+              <div class="project-top">
+                <span class="project-name">Titanic ML Pipeline</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-desc">
+                End-to-end preprocessing, feature engineering & model evaluation
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a
+            class="btn-primary"
+            href="https://github.com/yacinetalahari"
+            target="_blank"
+            >View GitHub</a
+          >
+          <a class="btn-ghost" href="mailto:yassinetalahari01@gmail.com"
+            >Contact</a
+          >
+        </div>
       </div>
-
-      <div class="profile__avatar">
-        <img src="profile_image.jpg" loading="lazy" alt="Mentor profile">
-      </div>
-
-      <div class="profile__name">
-        <h2>Talahari Yassine <span class="verified-icon"><img src="verified.png" alt="Verified"></span></h2>
-        <p>He / Him</p>
-      </div>
-    </header>
-
-    <ul class="social-links">
-      <li><a href="https://www.linkedin.com/in/yassine-talahari
-                  -78956a309?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=
-                  android_app"><i class="fab fa-linkedin-in"></i></a></li>
-      <li><a href="https://www.facebook.com/share/19ymP14dcr/"><i class="fab fa-facebook"></i></a></li>
-      <li><a href="https://www.instagram.com/yacine__.ta?igsh=MXZ5YmQ2Nmdqb3Bndg=="><i class="fab fa-instagram"></i></a>
-      </li>
-      <li><a href="https://x.com/talahriyacine?t=BIyHVcUWxsUI7_K-tO3rWg&s=09"><i class="fab fa-twitter"></i></a></li>
-      <li><a href="https://github.com/yacinetalahari"><i class="fab fa-github"></i></a></li>
-    </ul>
-
-    <main>
-      <div class="tabs-wrapper">
-        <ul class="tabs">
-          <li><button data-tab="about">About me</button></li>
-          <li><button data-tab="skills">Skills</button></li>
-          <li><button data-tab="reviews">Reviews</button></li>
-        </ul>
-      </div>
-
-      <div id="about" class="tab-content tab-content--active">
-        <p>still debutant , looking for more</p>
-      </div>
-      <div id="skills" class="tab-content">
-        <p>Html, CSS, PHP, JS, Next.js, C, C++, Game Dev, Video Editing</p>
-      </div>
-      <div id="reviews" class="tab-content">
-        <p>No reviews yet ...</p>
-      </div>
-    </main>
-
-    <a href="#" class="btn btn--primary">see more</a>
-  </div>
-
-  <script src="identite.js"></script>
-</body>
-
+    </div>
+    <script src="identite.js"></script>
+  </body>
 </html>
